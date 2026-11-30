@@ -7,7 +7,7 @@ public class User {
     private String username; // Потребителско име
     private String password; // парола
     private String fullName; // Цяло име
-    private Role role;
+    private Role role; //роля
 
     public User(String username, String password, String fullName, Role role) {
         if (username == null || username.trim().isEmpty()) {
