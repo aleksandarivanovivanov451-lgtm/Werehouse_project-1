@@ -11,10 +11,10 @@ public class Product {
     private String id;
     private String name;
     private Unit unit;
-    private double purchasePrice;
-    private double sellingPrice;
-    private double quantity;
-    private double criticalMinimum;
+    private double purchasePrice; // Доставна цена
+    private double sellingPrice; // Продажна цена
+    private double quantity; //количество
+    private double criticalMinimum; //опасен минимум
 
     private final List<StockAlertListener> listeners = new ArrayList<>();
 
