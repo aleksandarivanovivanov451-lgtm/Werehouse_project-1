@@ -22,7 +22,7 @@ public class Invoice {
 
     public Invoice(String invoiceNumber, LocalDateTime dateTime, OperationType type, String operatorUsername,
                    String partnerId, String partnerName, String productId, String getProductName,
-                   double quantity, double unitPrice, double totalAmount) {
+                   double quantity, double unitPrice ) {
         this.invoiceNumber = invoiceNumber;
         this.dateTime = dateTime;
         this.type = type;
@@ -33,7 +33,6 @@ public class Invoice {
         this.getProductName = getProductName;
         this.quantity = quantity;
         this.unitPrice = unitPrice;
-        this.totalAmount = totalAmount;
     }
 
     public String getInvoiceNumber() {return invoiceNumber;}
@@ -52,7 +51,7 @@ public class Invoice {
 
     public String getProductId() {return productId;}
 
-    public String getGetProductName() {return getProductName;}
+    public String getProductName() {return getProductName;}
 
     public double getQuantity() {return quantity;}
 
