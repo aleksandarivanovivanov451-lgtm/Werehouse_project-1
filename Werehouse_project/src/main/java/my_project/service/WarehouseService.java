@@ -70,7 +70,7 @@ public class WarehouseService {
     }
 
     // ==================== УПРАВЛЕНИЕ НА УЧАСТНИЦИ И НОМЕНКЛАТУРИ ====================
-
+//СЪздаване ан потрбител
     public void createUser (String username, String password , String fullName , Role role) throws WarehouseException, IOException {
         requireRole(Role.ADMIN);
         boolean exits = warehouse.getUsers().stream().anyMatch(u->u.getUsername().equalsIgnoreCase(username.trim()));
@@ -80,7 +80,7 @@ public class WarehouseService {
         warehouse.getUsers().add(new User(username, password, fullName, role));
         saveChange();
     }
-
+//Създаване на партньор
     public void createPartner(boolean isSupplier, String name, String bulstat, String address) throws WarehouseException, IOException{
         requireRole(Role.ADMIN, Role.OPERATOR);
         String id =(isSupplier ? "SUP-" : "CLI-") + (warehouse.getPartners().size() + 1);
@@ -89,7 +89,7 @@ public class WarehouseService {
         warehouse.getPartners().add(partner);
         saveChange();
     }
-
+//Създаване на продъкт
     public void createProduct(String name, Unit unit, double purchasePrice , double sellingPrice, double creiticalMin)
         throws WarehouseException, IOException {
         requireRole(Role.ADMIN, Role.OPERATOR);
